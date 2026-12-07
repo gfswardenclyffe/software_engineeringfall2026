@@ -4,6 +4,26 @@
 
 Production business site: https://galiel.wardenclyffefirm.com
 
+## Final delivery — CSCI 3340 Software Engineering I (December 7, 2026)
+
+| | Link |
+|---|---|
+| Live website | https://galiel.wardenclyffefirm.com/ |
+| X-Ray presentation tour | https://galiel.wardenclyffefirm.com/?xray=1 |
+| Repository | https://github.com/gfswardenclyffe/software_engineeringfall2026 |
+
+**Team and GitHub usernames**
+
+| Student | GitHub username | Role |
+|---|---|---|
+| Gustavo Franco-Sanchez | `gfswardenclyffe` | Repository administration, planning, development, integration, deployment, documentation |
+| Michelle Lopez Dieckmann | `michelleldieckmann` | Development support, UI review, testing, documentation |
+| Ryan Garza | `Garza-D-Ryan` | Development support, user-management review, testing, documentation |
+
+**Demo accounts (grading only, no real client data).** Client: `xray-client@example.invalid`. Staff: `galiel-xray-demo-staff` (sign in at `/admin/`). Passwords are delivered to the professor separately.
+
+**Architecture:** Django MVT (Model–View–Template). **Process:** Agile, iterative sprints. **Tests:** `python manage.py test portal galiel_ops` (100 tests).
+
 ## Features
 
 - **Accounts and profiles:** registration, email verification, password reset, EN/ES/FR client experience, structured contact information and optional fiscal details.
