@@ -67,7 +67,8 @@ This manual explains how to use Galiel as a **client** and as a **staff member**
 ### 2.8 Account options
 - **My profile**: update your phone, company and language.
 - **Fiscal data**: add your RFC and invoice details if you need an invoice.
-- **Delete a draft**: remove a process you no longer need (only drafts).
+- **Request an invoice**: inside a process, select **Necesito factura**. The team processes the request manually.
+- **Delete a draft**: remove a process you no longer need. Only drafts you created can be deleted, and you must confirm the reference number; submitted processes are protected.
 - **Request account deletion**: ask the team to close your account.
 
 ---
@@ -93,9 +94,26 @@ This manual explains how to use Galiel as a **client** and as a **staff member**
 - **Client conversations**: read and answer client messages.
 - **Announcements**: publish news in English, Spanish and French, with a start and an expiry date.
 
+### 3.5 Reminders and client requests
+- **Reminders**: create renewal reminders with a due date, and check the automatic document and quotation reminders.
+- **Account-deletion requests**: review each request before doing any account maintenance.
+- **Invoice requests**: review the request and issue the fiscal invoice externally, on the official tax portal.
+
+### 3.6 Daily checks
+- Verify the scheduled (cron) email logs.
+- Verify that the daily private backup was created.
+
 ---
 
-## 4. Troubleshooting
+## 4. Security
+
+- Never use links to guess another client's process ID: each client can only open his or her own processes and files.
+- If an unexpected permission error appears, contact support.
+- Private pages require HTTPS and a signed-in session.
+
+---
+
+## 5. Troubleshooting
 
 | Problem | Solution |
 |---|---|
